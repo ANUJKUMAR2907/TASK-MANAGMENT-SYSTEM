@@ -1,0 +1,14 @@
+# Ignore uploads and local configs
+/uploads/
+/config.php
+/.vscode/
+/.idea/
+/vendor/
+/node_modules/
+*.log
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.swp

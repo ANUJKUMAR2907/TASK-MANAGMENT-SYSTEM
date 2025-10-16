@@ -1,0 +1,49 @@
+/* Custom login styles - fresh gradient and adjusted card */
+.custom-bg{
+  background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 50%, #7c3aed 100%);
+  min-height: 100vh;
+}
+.login-box .card{
+  border-radius: 12px;
+  background: rgba(255,255,255,0.06);
+  border: none;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+}
+.login-logo a{
+  color: #fff;
+  font-weight: 700;
+}
+.btn-primary{
+  background: linear-gradient(90deg,#06b6d4,#3b82f6);
+  border: none;
+  box-shadow: 0 6px 18px rgba(59,130,246,0.25);
+}
+.btn-primary:hover{
+  opacity: 0.95;
+}
+.input-group-text{
+  background: rgba(255,255,255,0.03);
+  border: none;
+  color: #aab4d8;
+}
+.card-body .form-control{
+  background: rgba(255,255,255,0.03);
+  border: none;
+  color: #e6eef8;
+}
+.alert-danger{
+  background: rgba(220,38,38,0.15);
+  color: #ffdede;
+  border: none;
+}
+/* Modal styles */
+.modal-content{
+  background: linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));
+  border-radius: 10px;
+  color: #e6eef8;
+}
+.modal-header .close{ color: #e6eef8; }
+.modal-footer .btn-primary{
+  background: linear-gradient(90deg,#06b6d4,#8b5cf6);
+}
